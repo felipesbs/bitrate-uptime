@@ -105,17 +105,17 @@
     "url": "$SITE_SHARE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "share",
-    "status": "down",
-    "uptime": "96.73%",
-    "uptimeDay": "73.52%",
-    "uptimeWeek": "75.88%",
-    "uptimeMonth": "74.86%",
-    "uptimeYear": "90.93%",
+    "status": "up",
+    "uptime": "96.70%",
+    "uptimeDay": "71.23%",
+    "uptimeWeek": "74.84%",
+    "uptimeMonth": "74.80%",
+    "uptimeYear": "90.85%",
     "time": 3589,
-    "timeDay": 1351,
-    "timeWeek": 1738,
-    "timeMonth": 1857,
-    "timeYear": 3620,
+    "timeDay": 1274,
+    "timeWeek": 1687,
+    "timeMonth": 1853,
+    "timeYear": 3609,
     "dailyMinutesDown": {
       "2026-09-04": 484,
       "2026-09-05": 425,
@@ -219,7 +219,7 @@
       "2026-12-24": 450,
       "2026-12-25": 412,
       "2026-12-26": 381,
-      "2026-12-27": 0
+      "2026-12-27": 414
     }
   }
 ]
